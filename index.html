@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FUHSO Wrapped · 2026 Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Poppins:wght@500;600;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Flyer background -->
+  <div class="bg" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+    <span class="lines"></span>
+  </div>
+
+  <main class="stage">
+
+    <!-- ========== WELCOME ========== -->
+    <section class="screen screen-welcome is-active" id="welcome">
+      <div class="org">
+        <div class="org-logos">
+          <img src="assets/logo-fuhso.png" alt="Federal University of Health Sciences Otukpo crest" />
+          <img src="assets/logo-src.png" alt="FUHSO Student Representative Council logo" />
+        </div>
+        <p class="council">Student Representative Council<br />Federal University of Health<br />Sciences Otukpo</p>
+      </div>
+      <h1 class="brand">
+        <span class="brand-my">My FUHSO</span>
+        <span class="brand-wrapped">WRAPPED</span>
+      </h1>
+      <span class="edition">2026 Edition</span>
+      <p class="intro">Ten quick questions. One unforgettable year. Let’s wrap up your 2026 at FUHSO.</p>
+      <button class="btn btn-next btn-start" id="startBtn" type="button">Let’s begin</button>
+    </section>
+
+    <!-- ========== QUESTION CARD ========== -->
+    <section class="screen screen-question" id="questionScreen" aria-live="polite">
+      <div class="card-wrap">
+        <div class="card-back" aria-hidden="true"></div>
+        <form class="card" id="questionForm" novalidate>
+          <header class="card-top">
+            <div class="progress" id="progress"></div>
+            <button class="close" id="closeBtn" type="button" aria-label="Exit">
+              <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+            </button>
+          </header>
+
+          <div class="q-body" id="qBody">
+            <p class="q-label" id="qLabel">QUESTION 01</p>
+            <h2 class="q-title" id="qTitle"></h2>
+            <p class="q-hint" id="qHint">TYPE YOUR ANSWER</p>
+            <div class="q-field" id="qField"></div>
+            <p class="q-error" id="qError" role="alert"></p>
+          </div>
+
+          <footer class="card-actions">
+            <button class="btn btn-back" id="backBtn" type="button">Back</button>
+            <button class="btn btn-next" id="nextBtn" type="submit">Next</button>
+          </footer>
+        </form>
+      </div>
+    </section>
+
+    <!-- ========== SUMMARY ========== -->
+    <section class="screen screen-summary" id="summary">
+      <div class="summary-head">
+        <div class="org">
+          <div class="org-logos">
+            <img src="assets/logo-fuhso.png" alt="Federal University of Health Sciences Otukpo crest" />
+            <img src="assets/logo-src.png" alt="FUHSO Student Representative Council logo" />
+          </div>
+          <p class="council">Student Representative Council<br />Federal University of Health<br />Sciences Otukpo</p>
+        </div>
+        <h2 class="brand brand-sm">
+          <span class="brand-my">My FUHSO</span>
+          <span class="brand-wrapped">WRAPPED</span>
+        </h2>
+        <span class="edition">2026 Edition</span>
+        <p class="summary-sub">Here’s your year at a glance. Tap any answer to edit it.</p>
+      </div>
+      <ol class="summary-list" id="summaryList"></ol>
+      <button class="btn btn-submit" id="submitBtn" type="button">Proceed to Download</button>
+    </section>
+
+    <!-- ========== DONE ========== -->
+    <section class="screen screen-done" id="done">
+      <h2 class="done-title">That’s a wrap!</h2>
+      <p class="done-sub">Here’s your 2026 FUHSO Wrapped. Download it and share it.</p>
+      <div class="flyer-frame">
+        <img id="flyerImg" alt="Your completed My FUHSO Wrapped 2026 flyer" />
+      </div>
+      <button class="btn btn-submit btn-download" id="downloadBtn" type="button">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Download
+      </button>
+      <button class="link-btn" id="restartBtn" type="button">Start a new one</button>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">Built with love by David Ogugor</footer>
+
+  <script src="assets/flyer-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
